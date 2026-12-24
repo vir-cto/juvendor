@@ -1,0 +1,28 @@
+import type { CSSProperties } from "react";
+
+export const ui: Record<string, CSSProperties> = {
+  page: { padding: 28, minHeight: "100%", background: "#FFFAF6", color: "#292929" },
+  title: { margin: "0 0 6px", fontSize: 28, fontWeight: 800 },
+  sub: { margin: "0 0 20px", color: "#777", fontSize: 13, maxWidth: 700, lineHeight: 1.6 },
+  card: { background: "#fff", border: "1px solid #F0E5DC", borderRadius: 14, padding: 20, marginBottom: 20 },
+  h2: { margin: "0 0 14px", fontSize: 17, fontWeight: 800 },
+  grid: { display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))", gap: 14 },
+  label: { display: "flex", flexDirection: "column", gap: 6, fontSize: 12, fontWeight: 700, color: "#444" },
+  input: { padding: "10px 12px", border: "1px solid #E8DDD4", borderRadius: 9, fontSize: 13, font: "inherit", boxSizing: "border-box", width: "100%" },
+  row: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap", padding: "12px 0", borderTop: "1px solid #F3ECE5", fontSize: 13 },
+  muted: { color: "#888", fontSize: 12, marginTop: 4, lineHeight: 1.5 },
+  actions: { display: "flex", gap: 8, flexWrap: "wrap" },
+  primary: { border: 0, borderRadius: 9, background: "#F47B20", color: "#fff", padding: "10px 16px", fontWeight: 800, fontSize: 13, cursor: "pointer" },
+  secondary: { border: "1px solid #E8DCD0", borderRadius: 9, background: "#fff", color: "#51473F", padding: "10px 14px", fontWeight: 700, fontSize: 12, cursor: "pointer" },
+  danger: { border: 0, borderRadius: 9, background: "#B42318", color: "#fff", padding: "10px 14px", fontWeight: 700, fontSize: 12, cursor: "pointer" },
+  badge: { display: "inline-block", padding: "3px 8px", borderRadius: 20, fontSize: 10, fontWeight: 800, background: "#F1F2F4", color: "#555" },
+  good: { background: "#E9F9EE", color: "#237A43" },
+  warn: { background: "#FFF1E4", color: "#A9510C" },
+  bad: { background: "#FFF0F0", color: "#B42318" },
+  error: { padding: 12, borderRadius: 9, color: "#B42318", background: "#FFF0F0", marginBottom: 14, fontSize: 13 },
+  success: { padding: 12, borderRadius: 9, color: "#237A43", background: "#EDFFF3", marginBottom: 14, fontSize: 13 },
+  thumbs: { display: "flex", gap: 8, flexWrap: "wrap", margin: "8px 0" },
+  thumb: { width: 110, height: 110, objectFit: "cover", borderRadius: 8, border: "1px solid #E8DDD4" },
+  backdrop: { position: "fixed", inset: 0, zIndex: 1000, background: "rgba(28,20,12,.45)", display: "flex", alignItems: "center", justifyContent: "center", padding: 18 },
+  modal: { width: "100%", maxWidth: 460, background: "#fff", borderRadius: 16, padding: 22, display: "flex", flexDirection: "column", gap: 12 },
+};

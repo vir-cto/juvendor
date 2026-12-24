@@ -1,0 +1,85 @@
+:root {
+  --ju-orange: #f47b20;
+  --ju-orange-dark: #d96510;
+  --ju-bg: #fffaf6;
+  --ju-card: #ffffff;
+  --ju-text: #242424;
+  --ju-muted: #777777;
+  --ju-line: #f0e5dc;
+  --ju-radius: 14px;
+  --ju-pad: 16px;
+}
+
+html, body {
+  background: var(--ju-bg);
+  color: var(--ju-text);
+}
+
+/* Phones: stop side-by-side grids and full-width buttons */
+@media (max-width: 700px) {
+  main, [class*="-page"] {
+    padding: var(--ju-pad) !important;
+  }
+
+  [class*="stat-grid"],
+  [class*="stats"],
+  [class*="form-grid"],
+  [class*="form-row"],
+  [class*="filters"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  [class*="header"] {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  [class*="primary-button"],
+  button[class*="primary"] {
+    width: 100%;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  [class*="modal"] {
+    width: calc(100vw - 24px) !important;
+    max-height: calc(100vh - 24px);
+  }
+}
+
+@media (max-width: 900px) {
+  .vd-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 50;
+    height: 100vh;
+    overflow-y: auto;
+    background: #fff;
+  }
+
+  .vd-shell-mobile-open .vd-sidebar-overlay {
+    z-index: 40;
+  }
+
+  .vd-topbar,
+  .vd-page-content > header,
+  header {
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .ju-store-status {
+    position: static;
+    width: 100%;
+    margin: 8px 0 0;
+  }
+
+  .vd-page-content {
+    padding: 12px;
+  }
+}

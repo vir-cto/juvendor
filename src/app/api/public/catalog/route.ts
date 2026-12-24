@@ -1,0 +1,40 @@
+[{
+	"resource": "/c:/Users/gurra/OneDrive/Desktop/ju-vendor/backend/functions/src/notifications/onAppointmentCreated.ts",
+	"owner": "typescript",
+	"code": "2307",
+	"severity": 8,
+	"message": "Cannot find module 'firebase-functions/v2/firestore' or its corresponding type declarations.",
+	"source": "ts",
+	"startLineNumber": 1,
+	"startColumn": 35,
+	"endLineNumber": 1,
+	"endColumn": 68,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/gurra/OneDrive/Desktop/ju-vendor/backend/functions/src/notifications/onAppointmentCreated.ts",
+	"owner": "typescript",
+	"code": "2307",
+	"severity": 8,
+	"message": "Cannot find module 'firebase-functions/logger' or its corresponding type declarations.",
+	"source": "ts",
+	"startLineNumber": 2,
+	"startColumn": 25,
+	"endLineNumber": 2,
+	"endColumn": 52,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/c:/Users/gurra/OneDrive/Desktop/ju-vendor/backend/functions/src/notifications/onAppointmentCreated.ts",
+	"owner": "typescript",
+	"code": "7006",
+	"severity": 8,
+	"message": "Parameter 'event' implicitly has an 'any' type.",
+	"source": "ts",
+	"startLineNumber": 9,
+	"startColumn": 10,
+	"endLineNumber": 9,
+	"endColumn": 15,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+}]

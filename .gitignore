@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+.env
+.env.local
+.env.*.local
+!.env.example
+.DS_Store
+*.tsbuildinfo
+.vercel/
+.firebase/
+backend/functions/node_modules/
+backend/functions/lib/
+
+# project export files
+plain.txt
+se.py
+src/secrets/
+.env.local
