@@ -96,12 +96,17 @@ const config: CapacitorConfig = {
     url: devUrl ?? `https://${PRODUCTION_HOST}`,
     cleartext: Boolean(devUrl),
     androidScheme: "https",
-    allowNavigation: [
-      PRODUCTION_HOST,
-      "*.firebaseapp.com",
-      "*.googleapis.com",
-      "*.cashfree.com",
-    ],
+allowNavigation: [
+  PRODUCTION_HOST,
+  "*.firebaseapp.com",
+  "*.googleapis.com",
+  "*.gstatic.com",
+  "*.google.com",
+  "*.recaptcha.net",
+  "checkout.razorpay.com",
+  "api.razorpay.com",
+  "*.razorpay.com",
+],
   },
   android: {
     allowMixedContent: false,
